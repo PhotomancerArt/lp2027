@@ -1,6 +1,7 @@
 {
   "name": "lp2027",
   "private": true,
+  "license": "AGPL-3.0-or-later",
   "description": "Hygiene tooling for this repo: markdown linting/formatting, terminology auto-correction and spell checking.",
   "scripts": {
     "check": "s=0; npm run -s lint:md || s=1; npm run -s lint:terms || s=1; npm run -s lint:spell || s=1; exit $s",
