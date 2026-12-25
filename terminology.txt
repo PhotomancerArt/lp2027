@@ -25,3 +25,4 @@ no-std -> no_std
 sync'd -> synced
 /(\d+ ?)?mhz/ -> $1MHz
 principals, maxims -> principles, maxims
+chaning -> changing

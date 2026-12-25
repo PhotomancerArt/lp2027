@@ -16,7 +16,7 @@ Where practical, implementations are named for what they are, not where they run
 - `IncrementingClock` over `TestClock`
 - `FilesystemBlobStore` over `LocalBlobStore`
 
-These implementations are composed for the various places the system runs: 
+These implementations are composed for the various places the system runs:
 
 - in tests
 - on local dev machines
@@ -41,7 +41,7 @@ Some interfaces have optional features, called _capabilities_.
 
 The interface enumerates them, and each implementation says which it supports.
 
-## Composition 
+## Composition
 
 The system is made of parts that receive what they depend on.
 Wiring happens in one place per running system.
@@ -55,9 +55,9 @@ Where practical, the system is capable of describing itself, including:
 - the shape of data
 - its operations it offers and how to use them
 
-This metadata is anchored to the code that it describes, and is used to build the UI (data driven-ui), agent actions, and documentation.
+This metadata is anchored to the code that it describes, and is used to build the UI (data-driven UI), agent actions, and documentation.
 
-Its generation and storage is optional, and can be omitted in resource constrained environments like the [firmware zone](./zones/firmware/_firmware.md). 
+Its generation and storage is optional, and can be omitted in resource constrained environments like the [firmware zone](./zones/firmware/_firmware.md).
 
 ## Test worlds
 
@@ -76,7 +76,7 @@ Frontend code is therefore broken into two main layers:
 - UX layer where the logic and domain state is kept
 - View layer where the view and view state is kept
 
-The UX layer describes the view it wants using a shared model, and the view shows it. 
+The UX layer describes the view it wants using a shared model, and the view shows it.
 Events from the view travel back up to the UX where the change is handled.
 
 Most app behavior can be unit tested independently of the view.

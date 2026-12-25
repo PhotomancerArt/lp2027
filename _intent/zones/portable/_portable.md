@@ -2,7 +2,7 @@
 
 The portable zone holds code that is shared between the other zones.
 
-It holds most of the core domain logic and ideas, which must run everywhere. 
+It holds most of the core domain logic and ideas, which must run everywhere.
 
 ## Rules
 

@@ -40,7 +40,7 @@ Change is the heartbeat of software engineering, or "nothing is sacred."
 
 It's what makes software different from other disciplines, and should be taken seriously.
 
-It's critical that change be easy and smooth. 
+It's critical that change be easy and smooth.
 When changing something there should always be an upgrade path that's tested and automated.
 
 When designing anything, always ask: "how can we make this easy to change later? because it probably will."
@@ -61,7 +61,7 @@ This is kept in mind when designing and implementing every feature:
 - what measurements matter?
 - how do we measure them?
 - how do we track them over time?
-- what defines correctness? 
+- what defines correctness?
 - what likely problems will occur with this code?
 - how do we test for them?
 
@@ -72,4 +72,4 @@ Research existing solutions, use established and industry-standard terminology, 
 The important part of existing solutions is the theory and engineering work.
 
 Where possible, use existing solutions.
-If that's not possible because of limitations of the environment, adapt them. 
+If that's not possible because of limitations of the environment, adapt them.

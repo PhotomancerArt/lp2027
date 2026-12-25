@@ -26,9 +26,7 @@ The following SoCs are supported, with exact configurations coming later:
 
 Firmware code is `no_std`.
 
-
 ### Resource use
-
 
 Firmware code is subject to the tightest resource limits of the zones: memory, flash (program size), and CPU time.
 Resource use is budgeted and measured, with ratcheting tests on CI.

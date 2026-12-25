@@ -9,11 +9,10 @@ They serve as the first level of code organization and specify the rules by whic
 - [`app`](./app/_app.md): code that runs on end user machines
 
 - [`cloud`](./cloud/_cloud.md): code that runs in the cloud
- 
+
 - [`firmware`](./firmware/_firmware.md): code that runs on device, often with limited resources
 
 - [`portable`](./portable/_portable.md): code that runs everywhere
-
 
 ## Rules
 
@@ -25,4 +24,4 @@ They serve as the first level of code organization and specify the rules by whic
 
 - `app`, `cloud`, and `firmware` do not use each other's code, they communicate through the interfaces in `portable`
 
-- `dev` may use any zone to build, validate, and measure the system. 
+- `dev` may use any zone to build, validate, and measure the system.

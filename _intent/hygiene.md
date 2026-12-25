@@ -19,6 +19,6 @@ Corrections never changes the meaning or makes a word choice.
 
 ### Commands
 
-`npm run check` reports lint, terminology, and spelling findings without chaning files.
+`npm run check` reports lint, terminology, and spelling findings without changing files.
 
 `npm run fix` applies the terminology list and the Markdown auto-formatting.
