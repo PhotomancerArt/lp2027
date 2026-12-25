@@ -1,4 +1,4 @@
-// markdownlint config, shared by the CLI (`npm run lint:md`, `npm run format`)
+// markdownlint config, shared by the CLI (`npm run lint:md`, `npm run fix:md`)
 // and the VS Code markdownlint extension.
 {
   "config": {
@@ -7,5 +7,14 @@
     "MD013": false
   },
   "globs": ["**/*.md"],
-  "ignores": ["node_modules/**", ".changes/**", ".worktrees/**"]
+  // Agent-written (`.ai.md`) and generated (`.gen.md`) files are not hand-written prose.
+  "ignores": [
+    "node_modules/**",
+    ".changes/**",
+    ".worktrees/**",
+    // An `@import` line for Claude Code, not a document.
+    "CLAUDE.md",
+    "**/*.ai.md",
+    "**/*.gen.md"
+  ]
 }

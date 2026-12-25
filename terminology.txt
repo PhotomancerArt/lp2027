@@ -1,0 +1,27 @@
+# Terminology auto-corrections, applied to markdown prose by `npm run fix`
+# and reported by `npm run check`.
+#
+# One pair per line:   wrong -> right
+#
+# What belongs here: slips where the right side is unambiguously what was
+# meant -- spelling, hyphenation, casing. Never a pair that changes meaning
+# or makes a wording choice; those stay with the author.
+#
+# How matching works:
+# - The wrong side is literal text, matched as whole words, ignoring case.
+#   The right side is written exactly as given (so `socs -> SoCs` fixes
+#   SOCs, socs and Socs). One exception: when both sides start with the
+#   same letter and the right side is lowercase, a capital typed by the
+#   author is kept (Sync'd becomes Synced).
+# - Only prose is touched: code spans, code blocks, link targets and
+#   block quotes are left alone. `.ai.md` and `.gen.md` files are skipped.
+# - For anything a literal can't express, write the wrong side as a
+#   regular expression between slashes: /(\d+ ?)?mhz/ -> $1MHz
+# - Lines starting with `#` and blank lines are ignored.
+
+data driven-ui -> data-driven UI
+socs -> SoCs
+no-std -> no_std
+sync'd -> synced
+/(\d+ ?)?mhz/ -> $1MHz
+principals, maxims -> principles, maxims
