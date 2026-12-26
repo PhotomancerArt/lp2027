@@ -4,9 +4,9 @@ A lamp is a logical light source that can be controlled individually and shows o
 
 Lamps are often grouped into [fixtures](project/fixture.md).
 
-Lamps come in various kinds, accepting different control input, including: 
+Lamps come in various kinds, accepting different control input, including:
 
-- RGB: standard 3-channel full-color led, like the WS2812x 
+- RGB: standard 3-channel full-color led, like the WS2812x
 - RGBW: RGB and white
 - W: single white channel
 - WW: color temperature controllable white (cool white / warm white)

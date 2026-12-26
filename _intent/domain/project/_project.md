@@ -7,8 +7,8 @@ It includes the definition and arrangement of:
 - [patterns](./pattern.md)
 - [fixtures](./fixture.md)
 - [outputs](./output.md)
-- [presets](./preset.md) 
+- [presets](./preset.md)
 
 ## Identity
 
-Projects have a unique identity and are where all authoring occurs in the lightplayer app. 
+Projects have a unique identity and are where all authoring occurs in the lightplayer app.

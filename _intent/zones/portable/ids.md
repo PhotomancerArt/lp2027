@@ -18,4 +18,4 @@ Used when a short, friendly ID is needed in a URL or other human-viewable locati
 
 Alphanumeric UIDs, AEP-compatible, with enough entropy to not be guessable.
 
-## 
+##
