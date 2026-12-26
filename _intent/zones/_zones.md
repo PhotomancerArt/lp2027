@@ -4,6 +4,8 @@ Zones are where and when code runs in LightPlayer.
 
 They serve as the first level of code organization and specify the rules by which each is designed and built.
 
+[Domain-specific](../domain/_domain.md) ideas that affect many zones should be defined there.
+
 - [`dev`](./dev/_dev.md): code that runs during development
 
 - [`app`](./app/_app.md): code that runs on end user machines

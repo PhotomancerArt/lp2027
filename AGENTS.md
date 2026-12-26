@@ -22,3 +22,12 @@ If a human author asks for your help with a markdown file:
 
 1. offer suggestions for them to change.
 2. offer to create a companion `.ai.md` file with your contributions.
+
+## How this repo works
+
+LightPlayer is built with [human-driven development](https://github.com/Yona-Appletree/human-driven-development).
+
+Its design is written by its authors in their voice in [`_intent/`](./_intent), and agents implement from it.
+
+This is a rewrite in progress.
+The current LightPlayer lives at [PhotomancerArt/lightplayer](https://github.com/PhotomancerArt/lightplayer).

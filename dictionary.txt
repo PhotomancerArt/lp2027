@@ -3,3 +3,4 @@ Yona
 codegen
 cksum
 textlint
+Vi

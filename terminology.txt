@@ -26,3 +26,4 @@ sync'd -> synced
 /(\d+ ?)?mhz/ -> $1MHz
 principals, maxims -> principles, maxims
 chaning -> changing
+bluetooth -> Bluetooth
