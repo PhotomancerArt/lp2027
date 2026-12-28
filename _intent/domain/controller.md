@@ -10,6 +10,6 @@ Controllers can be simulated, running inside [Studio](../zones/app/studio.md) fo
 
 ## Identity
 
-Each controller has a unique, permanent identity, such as its mac address.
+Each controller has a unique, permanent identity, such as its MAC address.
 
 If a device can run multiple instances of LightPlayer, such as a desktop machine, each instance of it has its own identity, and is its own logical controller.
