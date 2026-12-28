@@ -30,3 +30,5 @@ bluetooth -> Bluetooth
 mac address -> MAC address
 Skrit -> Skirt
 trys -> tries
+usb -> USB
+wifi -> Wi-Fi
