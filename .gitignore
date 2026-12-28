@@ -8,6 +8,7 @@
 # Node tooling
 node_modules
 
-# JetBrains: share only the required-plugins list
+# JetBrains: share only the required-plugins list and the fix-on-save watcher
 .idea/*
 !.idea/externalDependencies.xml
+!.idea/watcherTasks.xml

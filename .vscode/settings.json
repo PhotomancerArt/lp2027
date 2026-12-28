@@ -5,5 +5,15 @@
     "editor.codeActionsOnSave": {
       "source.fixAll.markdownlint": "explicit"
     }
+  },
+  // On save, apply the same fixes as `npm run fix` to the saved file
+  // (terminology.txt, then formatting). Needs the Run on Save extension.
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": "\\.md$",
+        "cmd": "\"${workspaceFolder}/scripts/fix-file.sh\" \"${file}\""
+      }
+    ]
   }
 }
