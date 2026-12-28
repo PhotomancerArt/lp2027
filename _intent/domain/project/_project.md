@@ -1,6 +1,6 @@
 # Project
 
-A LightPlayer project is the authored definition of something the [firmware](../firmware.md) can run.
+A LightPlayer project is the authored definition of something the [firmware](../engine.md) can run.
 
 It includes the definition and arrangement of:
 

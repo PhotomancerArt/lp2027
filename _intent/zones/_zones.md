@@ -22,7 +22,7 @@ They serve as the first level of code organization and specify the rules by whic
 
 - All zones may use `portable` zone code
 
-- `portable` zone crates depend only on other `portable` code
+- `portable` zone code depend only on other `portable` code
 
 - `app`, `cloud`, and `firmware` do not use each other's code, they communicate through the interfaces in `portable`
 

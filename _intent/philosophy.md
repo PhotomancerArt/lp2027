@@ -4,7 +4,7 @@ This file holds Yona's thoughts on software engineering philosophy: the values, 
 
 It's mostly not directly actionable, but it should be kept in mind when making decisions and designing.
 
-### Theory building
+## Theory building
 
 [Programming is Theory Building](https://gwern.net/doc/cs/algorithm/1985-naur.pdf) and that theory is critically important.
 
@@ -23,7 +23,7 @@ An author should be able to answer questions like:
 
 The realization of the importance of this in the agentic era is what led to the development of the [human-driven development](https://github.com/Yona-Appletree/human-driven-development) process that this repo uses.
 
-### Answering questions
+## Answering questions
 
 Software architecture is about providing a framework for answering questions. Where does this go? What should this be named? How should we make this decision?
 
@@ -34,7 +34,7 @@ Software architecture is about providing a framework for answering questions. Wh
 - Adopting standards like the [AEPs](https://aep.dev)
 - Defining categories (like the zones)
 
-### Change
+## Change
 
 Change is the heartbeat of software engineering, or "nothing is sacred."
 
@@ -52,7 +52,7 @@ When designing anything, always ask: "how can we make this easy to change later?
 - Migrations and tests for them
 - Continuous integration, deployment, and observability
 
-### Testing, validation, and measurement
+## Testing, validation, and measurement
 
 Code is only as good as the tests that validate it, and measurement tells us how good it is.
 
@@ -65,7 +65,7 @@ This is kept in mind when designing and implementing every feature:
 - what likely problems will occur with this code?
 - how do we test for them?
 
-### Build on the shoulders of giants
+## Build on the shoulders of giants
 
 Research existing solutions, use established and industry-standard terminology, and adapt them for our use-cases.
 

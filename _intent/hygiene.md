@@ -15,7 +15,7 @@ A terminology list is kept in `<repo>/terminology.txt`.
 
 Each line is a `wrong -> right` pair for a known slip of spelling, hyphenation, or casing.
 
-Corrections never changes the meaning or makes a word choice.
+Corrections never changes the meaning or make a word choice.
 
 ### Commands
 

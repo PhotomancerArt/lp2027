@@ -1,8 +1,12 @@
 # Controller
 
-A controller is the logical system that runs LightPlayer [firmware](./firmware.md).
+A controller is the logical system that runs LightPlayer [firmware](engine.md).
 
 Usually, a controller runs on a [board](./board.md).
+
+## Simulation
+
+Controllers can be simulated, running inside [Studio](../zones/app/studio.md) for previewing hardware, or [dev](../zones/dev/_dev.md) tooling for testing and measurement.
 
 ## Identity
 

@@ -8,6 +8,6 @@ It is designed around a set of [journeys](./journeys/_journeys.md).
 
 The code is divided into [zones](./zones/_zones.md).
 
-It is shaped by a set of [patterns](./patterns.md).
+It is shaped by a set of [design patterns](design.md).
 
 It is built according to the [philosophy](./philosophy.md).

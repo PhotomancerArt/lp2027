@@ -1,4 +1,4 @@
-# Patterns
+# Design patterns
 
 These design patterns shape the code in every [zone](./zones/_zones.md).
 
