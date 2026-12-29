@@ -33,3 +33,4 @@ trys -> tries
 usb -> USB
 wifi -> Wi-Fi
 revers -> reverse
+eminating -> emanating
