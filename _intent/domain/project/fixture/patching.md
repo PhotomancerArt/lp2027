@@ -21,7 +21,7 @@ A flow is a part's rule for patching the parts contained within it:
 
 ## Direction
 
-A segment is patched forward or in revers along the wire.
+A segment is patched forward or in reverse along the wire.
 
 Direction is separate from which end a [shape](./layout.md#shape) is drawn from.
 
