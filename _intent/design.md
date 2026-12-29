@@ -88,3 +88,7 @@ There are multiple consumers of the UX layer:
 - behavior tests
 - the app's agent tools
 - the actual UI components
+
+## Tagged unions
+
+Tagged unions are standardized and used liberally in the application to allow future expansion and give semantic meaning over booleans and other simpler data types.

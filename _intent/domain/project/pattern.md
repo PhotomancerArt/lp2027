@@ -1,6 +1,6 @@
 # Pattern
 
-A pattern is something that can generate a frame of animation to be displayed on some [fixture](fixture.md).
+A pattern is something that can generate a frame of animation to be displayed on some [fixture](fixture/fixture.md).
 
 Patterns can be in 1D, 2D, or 3D.
 

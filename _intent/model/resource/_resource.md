@@ -1,10 +1,18 @@
-# Resources
+# Resource
 
-LightPlayer's conceptual data model and API follows a resource-oriented design, per [AEP-121](https://aep.dev/121/).
+A resource is the unit of change, revision, transfer, and permissions.
 
-Actual data storage may vary from the resource model, but resources are the canonical way its authors conceptualize the model.
+All resources are [objects](../object/_object.md) and each has a [page](../object/presentations.ux.md#page) at a [path](./path.md).
+
+## Model
 
 Resources form a hierarchy of alternating nested resources and collections, each supporting a small number of methods.
+
+The model is inspired by [AEP-121](https://aep.dev/121/).
+
+## Storage
+
+Actual data storage may vary from the resource model, but resources are the canonical way its authors conceptualize the model.
 
 ## What is a resource?
 

@@ -13,4 +13,4 @@ Examples include:
 
 ## Identity
 
-Boards are identified by a [slug](../zones/portable/ids.md#slugs).
+Boards are identified by a [slug](../model/ids.md#slugs).

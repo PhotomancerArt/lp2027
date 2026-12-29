@@ -26,7 +26,7 @@ Any device can generate one with no network, and gives it to the cloud as the re
 
 ## Hardware IDs
 
-IDs read from the hardware and not chosen, such as a [controller's](../../domain/controller.md) MAC address.
+IDs read from the hardware and not chosen, such as a [controller's](../domain/controller.md) MAC address.
 
 ## Representation
 
@@ -42,9 +42,9 @@ Crockford's base-32 is used as the alphabet.
 
 ### Scope
 
-An ID is unique only within its [collection](resources/collections.md), and IDs do not say what kind of thing they identify.
+An ID is unique only within its [collection](resource/collection.md), and IDs do not say what kind of thing they identify.
 
-Wherever the kind is not already known, the [resource path](resources/paths.md) is used, such as `projects/k3f9...`.
+Wherever the kind is not already known, the [resource path](resource/paths.md) is used, such as `projects/k3f9...`.
 
 All IDs in one collection are of the same form.
 
