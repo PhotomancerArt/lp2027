@@ -4,12 +4,13 @@
   "license": "AGPL-3.0-or-later",
   "description": "Hygiene tooling for this repo: markdown linting/formatting, terminology auto-correction and spell checking.",
   "scripts": {
-    "check": "s=0; npm run -s lint:md || s=1; npm run -s lint:terms || s=1; npm run -s lint:spell || s=1; exit $s",
+    "check": "s=0; npm run -s lint:md || s=1; npm run -s lint:terms || s=1; npm run -s lint:spell || s=1; npm run -s lint:intent || s=1; exit $s",
     "fix": "npm run -s fix:terms && npm run -s fix:md",
     "lint": "npm run check",
     "lint:md": "markdownlint-cli2",
     "lint:terms": "textlint \"_intent/**/*.md\" \"*.md\"",
     "lint:spell": "cspell --no-progress --gitignore .",
+    "lint:intent": "node scripts/check-intent.mjs",
     "fix:md": "markdownlint-cli2 --fix",
     "fix:terms": "textlint --fix \"_intent/**/*.md\" \"*.md\"",
     "format": "npm run fix:md"
