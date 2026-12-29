@@ -1,6 +1,6 @@
 # Layout
 
-A [fixture's](./fixture.md) layout is a tree of authored [parts](#part), arranged in the fixture's [space](./fixture.md#space).
+A [fixture's](_fixture.md) layout is a tree of authored [parts](#part), arranged in the fixture's [space](_fixture.md#space).
 
 ## Part
 

@@ -1,6 +1,6 @@
 # Patching
 
-Patching gives each [segment](./layout.md#segment) of a [fixture](./fixture.md) an [address](../output.md#address) on an [output device](../output.md).
+Patching gives each [segment](./layout.md#segment) of a [fixture](_fixture.md) an [address](../output.md#address) on an [output device](../output.md).
 
 It is named for a patch panel.
 

@@ -2,12 +2,10 @@
 
 LightPlayer is a system that makes building, running, and sharing light art as easy and intuitive as possible.
 
-Its ideas are defined in the [domain](./domain/_domain.md).
+Explore these concepts:
 
-It is designed around a set of [journeys](./journeys/_journeys.md).
-
-The code is divided into [zones](./zones/_zones.md).
-
-It is shaped by a set of [design patterns](design.md).
-
-It is built according to the [philosophy](./philosophy.md).
+- [model](model/_model.md) - core concepts unrelated to the lighting domain
+- [domain](./domain/_domain.md) - the domain concepts
+- [zones](./zones/_zones.md) - the implementation concepts by where they run
+- [design patterns](design.md) - the engineering design patterns
+- [philosophy](./philosophy.md) - the engineering philosophy behind the design

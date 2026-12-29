@@ -5,7 +5,7 @@ A LightPlayer project is the authored definition of something the [firmware](../
 It includes the definition and arrangement of:
 
 - [patterns](./pattern.md)
-- [fixtures](fixture/fixture.md)
+- [fixtures](fixture/_fixture.md)
 - [outputs](./output.md)
 - [presets](./preset.md)
 
