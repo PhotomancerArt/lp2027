@@ -1,5 +1,8 @@
 # Board
 
+- Resource type: `board`
+- Resource path: `boards/<slug>`
+
 A board is a kind of hardware that runs a single [controller](./controller.md).
 
 A machine that can run multiple instances of LightPlayer, such as a desktop computer, is not a board.
