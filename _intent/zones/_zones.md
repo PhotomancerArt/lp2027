@@ -4,7 +4,7 @@ Zones are where and when code runs in LightPlayer.
 
 They serve as the first level of code organization and specify the rules by which each is designed and built.
 
-[Domain-specific](../domain/_domain.md) ideas that affect many zones should be defined there.
+[Domain-specific](../backend/_backend.md) ideas that affect many zones should be defined there.
 
 - [`dev`](./dev/_dev.md): code that runs during development
 
@@ -14,7 +14,7 @@ They serve as the first level of code organization and specify the rules by whic
 
 - [`firmware`](./firmware/_firmware.md): code that runs on device, often with limited resources
 
-- [`portable`](./portable/_portable.md): code that runs everywhere
+- [`portable`](portable.md): code that runs everywhere
 
 ## Rules
 
