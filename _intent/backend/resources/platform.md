@@ -2,6 +2,7 @@
 kind: resource
 singular: platform
 path: platform
+reach: local
 ---
 
 # Platform

@@ -10,14 +10,19 @@ A resource's reach says which Backends hold it.
 
 ### global
 
-Held by Backend that knows about it, and is kept in sync between them. Examples: [Project](project/_project.md) and [Account](./account.md).
+Sent [upstream](../_backend.md#upstream), and held by every Backend that has been given it.
+
+Examples:
+
+- [Project Resource](project/_project.md)
+- [Account Resource](./account.md).
 
 ### local
 
-Held only by the backend that it was made in, and meaningless elsewhere. Examples: [Studio](./studio.md) and [Link](./link.md).
+Held only by the backend that it was made in, and meaningless elsewhere. Examples: [Studio](studio/_studio.md) and [Link](studio/link.md).
 
 ## Lifetime
 
-Resources that cannot outlive another is the child of that resource.
+A resource that cannot outlive another is that resource's child.
 
-For example, a [Link](./link.md) ends when the [Studio](./studio.md) holding it closes.
+For example, a [Link](studio/link.md) ends when the [Studio](studio/_studio.md) holding it closes.

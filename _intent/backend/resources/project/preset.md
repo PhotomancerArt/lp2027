@@ -3,6 +3,7 @@ kind: resource
 singular: preset
 plural: presets
 path: projects/<project-id>/presets/<preset-id>
+reach: global
 ---
 
 # Preset

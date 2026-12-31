@@ -2,7 +2,7 @@
 
 The app zone holds code that runs on desktops and mobile devices by a user of the software.
 
-Code run by authors lives in the [dev zone](dev.md).
+Code run by [Developers](../ux/roles.md#developer) lives in the [dev zone](dev.md).
 
 It includes:
 

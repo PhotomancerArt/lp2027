@@ -2,4 +2,4 @@
 
 Future work.
 
-A network-local [Backend](../_backend.md) that provides a local [Environment](../../base/environment.md) detached from the cloud, or
+A [Backend](../_backend.md) on a local network, between [Browser Backends](browser.md) and a [Cloud Backend](./cloud.md).

@@ -8,15 +8,15 @@ It follows a [Resource-oriented design](https://aep.dev/121).
 
 There are several kinds of Backend:
 
-- [Local Backends](./backends/local.md)
+- [Browser Backends](backends/browser.md)
 - [Cloud Backends](./backends/cloud.md)
 
 ## Upstream
 
 A Backend may have an upstream: another Backend it syncs with.
 
-- A [Local Backend](./backends/local.md)'s upstream is a [Cloud Backend](./backends/cloud.md)
-- The Cloud Backend has none
+- A [Browser Backend](backends/browser.md)'s upstream is a [Cloud Backend](./backends/cloud.md)
+- Cloud Backends have none
 
 In the future, [Network Backends](./backends/network.md) may be supported.
 
@@ -49,7 +49,7 @@ The Backend keeps what it was last told, and says when it was told.
 A Backend is fully functional without its upstream.
 
 This allows Studio to run without access to a network, and without caring about the availability of the upstream.
-That is the duty of the local Backend.
+That is the duty of the Browser Backend.
 
 What Backends cannot do themselves, they pass upstream, and they plainly say when they cannot do something because of the upstream being unreachable.
 

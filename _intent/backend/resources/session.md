@@ -3,6 +3,7 @@ kind: resource
 singular: session
 plural: sessions
 path: sessions/<id>
+reach: local
 ---
 
 # Session resource

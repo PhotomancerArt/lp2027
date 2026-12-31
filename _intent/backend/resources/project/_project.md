@@ -25,3 +25,17 @@ Logically, each Revision holds the entire [Content](#content) of the project, re
 ## Content
 
 Project Content are the authored files that make up a Project.
+
+## Controllers
+
+A project lists the [controllers](../controller/_controller.md) it is installed on.
+
+A simulated controller is always available, and is not listed.
+
+## Revisions
+
+Every change to a project makes a new revision.
+
+Revisions are identified by a hash of their contents.
+
+Revisions mention their parent revision(s), which form a git-like version graph.
