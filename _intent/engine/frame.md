@@ -10,7 +10,7 @@ source-paths:
 
 # Frame
 
-A frame is one complete set of values for an [output device](../project/output.md)'s [control channels](../project/output.md#control-channel), at one moment.
+A frame is one complete set of values for an [output device](../project/content/output.md)'s [control channels](../project/content/output.md#control-channel), at one moment.
 
 The [engine](_engine.md) makes a frame for each output device many times a second, and the output device sends it to its ports.
 

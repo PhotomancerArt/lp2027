@@ -1,4 +1,5 @@
 ---
+kind: resource
 singular: controller
 plural: controllers
 path: controllers/<id>
@@ -6,4 +7,21 @@ path: controllers/<id>
 
 # Controller resource
 
-Represents a [Controller](../../controller/_controller.md)
+Represents a known [Controller](../../controller/_controller.md) instance, giving it identity.
+
+The Controller resource manages both local controllers, such as simulations, and remote controllers.
+
+It knows about:
+
+- The [Links](./link.md) connected to it
+- Its [host](#host)
+
+## Host
+
+A Controller's host is the system that it is running in.
+
+[Firmware Controllers](../../controller/controllers/firmware/_firmware.md) are their own host.
+
+[Web Worker Controllers](../../controller/controllers/web-worker/_web-worker.md) are hosted by a [Studio](./studio.md).
+
+[App Controllers](../../controller/controllers/app/_app.md) may be standalone, or hosted by a [Backend](../_backend.md).

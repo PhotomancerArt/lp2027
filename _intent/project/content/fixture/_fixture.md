@@ -1,6 +1,6 @@
 # Fixture
 
-A fixture is a group of [lamps](../../engine/lamp.md) arranged by a [mapping](patching.md), displaying some [pattern](../pattern.md).
+A fixture is a group of [lamps](../../../engine/lamp.md) arranged by a [mapping](patching.md), displaying some [pattern](../pattern.md).
 
 Fixtures provide a way to control many lamps together, and often correspond to a single physical object.
 

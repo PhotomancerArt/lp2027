@@ -13,7 +13,7 @@ Objects have standardized fields so their display can be generic.
 
 ## Icon
 
-A [tagged union](../../_sdlc/design.md#tagged-unions) of what to show when an icon is needed:
+A [tagged union](../../sdlc/design.md#tagged-unions) of what to show when an icon is needed:
 
 - a predefined icon from whatever icon libraries we support
 - a custom icon

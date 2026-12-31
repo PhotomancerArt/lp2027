@@ -32,7 +32,7 @@ Repeats can be:
 
 ## Segment
 
-A segment is a run of [lamps](../../engine/lamp.md) that are wired one after another.
+A segment is a run of [lamps](../../../engine/lamp.md) that are wired one after another.
 
 Segments are the only direct holders of lamps.
 
@@ -40,4 +40,4 @@ A [shape](#shape) makes one or more segments.
 
 ## Lamp
 
-Within a fixture, a [lamp](../../engine/lamp.md) has a position in the layout and an index in its containing segment.
+Within a fixture, a [lamp](../../../engine/lamp.md) has a position in the layout and an index in its containing segment.

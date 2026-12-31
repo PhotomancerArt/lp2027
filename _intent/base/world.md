@@ -2,9 +2,11 @@
 
 The World is everything that any part of the system may need to access that is outside itself.
 
-This may include IO, and storage, access to external services.
+This includes:
 
-The exact meaning depends on context.
+- IO and filesystem
+- time
+- The [Backend](../backend/_backend.md) and its resources
 
 ## Test World
 

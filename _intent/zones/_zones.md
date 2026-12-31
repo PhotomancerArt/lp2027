@@ -1,8 +1,10 @@
 # Zones
 
-Zones are where and when code runs in LightPlayer.
+A Zone is a set of rules that code is built under, set by where and when the code runs.
 
-They serve as the first level of code organization and specify the rules by which each is designed and built.
+Zones say what code may assume about its environment, what it may depend on, what limits it must work within, and how it is tested.
+
+[Parts](../_intent.md#parts) are the main unit of code organization, each having code in several Zones, following that Zone's rules.
 
 [Domain-specific](../backend/_backend.md) ideas that affect many zones should be defined there.
 

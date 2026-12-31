@@ -1,8 +1,8 @@
 # Output device
 
-An output device is a logical device that controls [lamps](../engine/lamp.md) and other hardware.
+An output device is a logical device that controls [lamps](../../engine/lamp.md) and other hardware.
 
-It may represent local ports on the [controller](../controller/_controller.md) or some other peripheral or piece of hardware accessible by network.
+It may represent local ports on the [controller](../../controller/_controller.md) or some other peripheral or piece of hardware accessible by network.
 
 Examples include:
 
@@ -23,7 +23,7 @@ The [channels](#control-channel) on a port are grouped into [spans](#span).
 
 Each port has an ordered set of control channels, each of which represents the smallest division of control in LightPlayer.
 
-When controlling lamps, each control channel generally corresponds to a lamp's [color channel](../engine/lamp.md#color-channels).
+When controlling lamps, each control channel generally corresponds to a lamp's [color channel](../../engine/lamp.md#color-channels).
 
 ## Span
 

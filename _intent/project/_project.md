@@ -1,17 +1,24 @@
 # Project
 
-A project is the authored definition of what the [engine](../engine/_engine.md) can play.
+A Project is the authored definition of what the [engine](../engine/_engine.md) can play.
 
-It is the central [resource](../base/resource/_resource.md) of LightPlayer: all authoring happens in a project.
+Each instance of a Project is represented by the [Project resource](../backend/resources/project.md).
+
+Projects consist of [contents](#contents) which are the authored [Object](../base/object/_object.md) that make up the project.
+
+The adjustable
+
+## Intent
+
+Each
 
 ## Contents
 
-Everything authored in a project is an [object](../base/object/_object.md) inside it, addressed by `projects/<id>#<object-id>`
+Everything authored in a project is an [Object](../base/object/_object.md) inside it, addressed by `projects/<id>#<object-id>`
 
-- [patterns](pattern.md)
-- [fixtures](fixture/_fixture.md)
-- [outputs](output.md)
-- [presets](preset.md)
+- [patterns](content/pattern.md)
+- [fixtures](content/fixture/_fixture.md)
+- [outputs](content/output.md)
 
 ## Identity
 

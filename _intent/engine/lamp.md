@@ -2,7 +2,7 @@
 
 A lamp is a logical light source that can be controlled individually and shows one color.
 
-Lamps are often grouped into [fixtures](../project/fixture/_fixture.md).
+Lamps are often grouped into [fixtures](../project/content/fixture/_fixture.md).
 
 Lamps come in various kinds, accepting different control input, including:
 

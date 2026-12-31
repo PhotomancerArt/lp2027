@@ -13,9 +13,9 @@ promoted:
 
 # Link
 
-A link is one connection between [Studio](../studio/_studio.md) and a [controller](../controller/_controller.md).
+A Link is a connection between a [Studio](../studio/_studio.md) and a [Controller](../controller/_controller.md).
 
-A link carries whole messages, in order, and either end can tell when it has dropped.
+A Link carries whole messages, in order, and either end can tell when it has dropped.
 
 ## Transport
 

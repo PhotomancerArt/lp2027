@@ -1,8 +1,16 @@
 # Studio
 
-Studio is the main user-facing frontend application of LightPlayer, hosted at `lightplayer.app` or a sub-domain of it.
+Studio is the main user-facing application of LightPlayer, hosted at `lightplayer.app` or a sub-domain of it.
 
-It provides [project](../project/_project.md) authoring and [controller](../controller/_controller.md) access.
+Its frontend provides:
+
+- [Project](../project/_project.md) authoring
+- [Controller](../controller/_controller.md) management
+
+It also provides:
+
+- Hosting [Web Worker Controller](../controller/_controller.md) for simulation
+- Holding Bluetooth and USB [Links](../base/link.md) to connected firmware Controllers
 
 It is a web app.
 
