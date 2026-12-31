@@ -1,5 +1,8 @@
 # Settings
 
-Project Settings are the end-user configurable controls that change how the Project runs.
+Settings are the end-user configurable controls that change how a [Project](./_project.md) runs.
 
-Groups of saved Settings are called [Presets](../backend/resources/preset.md).
+A Project defines its Settings.
+Each [Controller](../controller/_controller.md) running the Project holds it values for them.
+
+Two Controllers running the same Project may be each using different Settings.

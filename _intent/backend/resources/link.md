@@ -3,6 +3,7 @@ kind: resource
 singular: link
 plural: links
 path: links/<id>
+reach: local
 ---
 
 # Link resource

@@ -1,9 +1,9 @@
 # Machine
 
-A Machine is a logical computing environment.
+A Machine is one computing environment that LightPlayer runs in.
 
-They can represent:
+A Machine can be:
 
 - A desktop computer
 - A server or docker container
-- A [board](../controller/controllers/firmware/board.md)
+- An embedde device, built on a [board](../controller/controllers/firmware/board.md)

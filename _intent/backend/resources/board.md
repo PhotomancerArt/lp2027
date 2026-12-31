@@ -3,6 +3,7 @@ kind: resource
 singular: board
 plural: boards
 path: boards/<slug>
+reach: global
 ---
 
 # Board resource

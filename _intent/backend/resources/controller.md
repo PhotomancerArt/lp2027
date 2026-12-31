@@ -18,9 +18,9 @@ It knows about:
 
 ## Host
 
-A Controller's host is the system that it is running in.
+A Controller's host is what started it and can stop it.
 
-[Firmware Controllers](../../controller/controllers/firmware/_firmware.md) are their own host.
+[Firmware Controllers](../../controller/controllers/firmware/_firmware.md) have no host. They run directly on their [Machine](../../base/machine.md).
 
 [Web Worker Controllers](../../controller/controllers/web-worker/_web-worker.md) are hosted by a [Studio](./studio.md).
 

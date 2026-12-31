@@ -3,6 +3,7 @@ kind: resource
 singular: studio
 plural: studios
 path: studios/<id>
+reach: local
 ---
 
 # Studio resource

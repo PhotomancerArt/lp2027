@@ -14,7 +14,7 @@ It also provides:
 
 It is a web app.
 
-It consumes the [backend](../backend/_backend.md).
+It talks to the [Backend](../backend/_backend.md) about what other things exist, and directly to Controllers over a Links it holds.
 
 ## Intent
 

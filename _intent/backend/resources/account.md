@@ -3,6 +3,7 @@ kind: resource
 singular: account
 plural: accounts
 path: accounts/<id>
+reach: global
 ---
 
 # Account resource

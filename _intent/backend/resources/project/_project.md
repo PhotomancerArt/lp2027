@@ -3,13 +3,14 @@ kind: resource
 singular: project
 plural: projects
 path: projects/<id>
+reach: global
 ---
 
 # Project resource
 
-The Project resource represents a stored project in the [Backend](../_backend.md).
+The Project resource represents a stored project in the [Backend](../../_backend.md).
 
-It holds the authored content of the [Project](../../project/_project.md), its [revisions](#revisions) and any other necessary metadata.
+It holds the authored content of the [Project](../../../project/_project.md), its [revisions](#revisions) and any other necessary metadata.
 
 ## Revisions
 
