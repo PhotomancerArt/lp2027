@@ -1,6 +1,6 @@
 # Project Controls
 
-A [Project's](./_project.md) Controls are the things that a [Consumer](../ux/roles#consumer) of the project can interact with.
+A [Project's](./_project.md) Controls are the things that a [Consumer](../ux/roles.md#consumer) of the project can interact with.
 
 Some are persistent, like brightness, and others are transient, like an XY pad, or audio input.
 

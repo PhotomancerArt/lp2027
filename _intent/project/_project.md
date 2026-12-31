@@ -2,7 +2,7 @@
 
 A Project is the authored definition of what the [engine](../engine/_engine.md) can play.
 
-Backends store them as the [Project Resource](../backend/resources/project.md).
+Backends store them as the [Project Resource](../backend/resources/project/_project.md).
 
 Projects have:
 

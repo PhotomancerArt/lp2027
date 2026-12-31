@@ -8,13 +8,13 @@ Zones say what code may assume about its environment, what it may depend on, wha
 
 [Domain-specific](../backend/_backend.md) ideas that affect many zones should be defined there.
 
-- [`dev`](./dev/_dev.md): code that runs during development
+- [`dev`](./dev.md): code that runs during development
 
-- [`app`](./app/_app.md): code that runs on end user machines
+- [`app`](./app.md): code that runs on end user machines
 
-- [`cloud`](./cloud/_cloud.md): code that runs in the cloud
+- [`cloud`](./cloud.md): code that runs in the cloud
 
-- [`firmware`](./firmware/_firmware.md): code that runs on device, often with limited resources
+- [`firmware`](./firmware.md): code that runs on device, often with limited resources
 
 - [`portable`](portable.md): code that runs everywhere
 
