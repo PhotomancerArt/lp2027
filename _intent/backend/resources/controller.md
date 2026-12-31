@@ -3,6 +3,7 @@ kind: resource
 singular: controller
 plural: controllers
 path: controllers/<id>
+reach: global
 ---
 
 # Controller resource

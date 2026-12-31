@@ -1,6 +1,8 @@
 # Machine
 
-A Machine is one computing environment that LightPlayer runs in.
+A Machine is a place where code runs and shares storage.
+
+Code on one Machine can reach the rest of it directly
 
 A Machine can be:
 
@@ -11,7 +13,7 @@ A Machine can be:
 
 ## In a browser
 
-Browsers keep each origin separate: its tabs and workers can reach each other and share storage, and nothing outside the origin can.
+A browser keep each origin separate: its tabs and workers can reach each other and share storage, and nothing outside the origin can.
 
 So every [Studio](../studio/_studio.md) tab opened at the same address, in the same browser profile, is one Machine and shares one [Browser Backend](../backend/backends/browser.md).
 
