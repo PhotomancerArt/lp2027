@@ -1,3 +1,4 @@
+Advatek
 cksum
 codegen
 CRDT
@@ -15,7 +16,7 @@ SDLC
 Seeed
 textlint
 unguessability
-ViAdvatek
+Vi
 WLED
 XIAO
 Yona
