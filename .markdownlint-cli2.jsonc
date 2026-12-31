@@ -4,7 +4,9 @@
   "config": {
     "default": true,
     // Intent is written one sentence per line, so lines are often long.
-    "MD013": false
+    "MD013": false,
+    // "Link" is a LightPlayer concept, so `[Link](...)` is descriptive here.
+    "MD059": { "prohibited_texts": ["click here", "here", "more"] }
   },
   "globs": ["**/*.md"],
   // Agent-written (`.ai.md`) and generated (`.gen.md`) files are not hand-written prose.
