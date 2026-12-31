@@ -1,4 +1,4 @@
-// markdownlint config, shared by the CLI (`npm run lint:md`, `npm run fix:md`)
+// markdownlint config, shared by the CLI (`npm run check:format`, `npm run fix:format`)
 // and the VS Code markdownlint extension.
 {
   "config": {

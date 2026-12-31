@@ -1,5 +1,5 @@
 // textlint config: applies the "wrong -> right" pairs in terminology.txt to
-// markdown prose (`npm run lint:terms`, `npm run fix:terms`).
+// markdown prose (`npm run check:terms`, `npm run fix:terms`).
 const fs = require("node:fs");
 const path = require("node:path");
 
