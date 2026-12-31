@@ -8,8 +8,13 @@ The thing itself is defined elsewhere, in its own [part](../../_intent.md#parts)
 
 A resource's reach says which Backends hold it.
 
-- **global:** held by Backend that knows about it, and is kept in sync between them. Examples: [Project](project/_project.md) and [Account](./account.md).
-- **local:** held only by the backend that it was made in, and meaningless elsewhere. Examples: [Studio](./studio.md) and [Link](./link.md).
+### global
+
+Held by Backend that knows about it, and is kept in sync between them. Examples: [Project](project/_project.md) and [Account](./account.md).
+
+### local
+
+Held only by the backend that it was made in, and meaningless elsewhere. Examples: [Studio](./studio.md) and [Link](./link.md).
 
 ## Lifetime
 

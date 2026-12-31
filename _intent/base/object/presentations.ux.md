@@ -4,7 +4,7 @@ Objects know how to render themselves in different presentations.
 
 The presentation of an object is decided by its container.
 
-Smaller presentations allow the user to dive deeper into the object, following the principle of [progressive disclosure](../../studio/principles.md#progressive-disclosure).
+Smaller presentations allow the user to dive deeper into the object, following the principle of [progressive disclosure](../../ux/principles.md#progressive-disclosure).
 
 All objects support [mention](#mention), [card](#card), and [row](#row) presentation.
 

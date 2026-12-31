@@ -1,8 +1,7 @@
 # Settings
 
-Settings are the end-user configurable controls that change how a [Project](./_project.md) runs.
+Settings are the values assigned to a [Project](./_project.md)'s [Controls](./controls.md).
 
-A Project defines its Settings.
-Each [Controller](../controller/_controller.md) running the Project holds it values for them.
+Each [Controller](../controller/_controller.md) running the Project holds its own values for them.
 
-Two Controllers running the same Project may be each using different Settings.
+Settings may be saved as a [Preset](./preset.md) for later use.
